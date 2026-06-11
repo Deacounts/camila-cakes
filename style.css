@@ -1,0 +1,106 @@
+/* ==========================================================================
+   Camila Cakes — Ateliê e Confeitaria
+   Design System & Reset
+   ========================================================================== */
+
+/* --- Reset básico --- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+img,
+picture,
+video,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+/* --- Design tokens --- */
+:root {
+  /* Cores */
+  --celeste: #4FB8E0;
+  --celeste-claro: #8FD4EE;
+  --rosa: #EC5E88;
+  --rosa-escuro: #D84372;
+  --cinza: #5A5A5A;
+  --carvao: #2E2A2B;
+  --creme: #FBF7F4;
+  --branco: #FFFFFF;
+
+  /* Tipografia */
+  --fonte-display: 'Fraunces', serif;
+  --fonte-corpo: 'Inter', sans-serif;
+
+  /* Espaçamentos (escala) */
+  --esp-1: 0.5rem;   /*  8px */
+  --esp-2: 1rem;     /* 16px */
+  --esp-3: 1.5rem;   /* 24px */
+  --esp-4: 2.5rem;   /* 40px */
+  --esp-5: 4rem;     /* 64px */
+  --esp-6: 6rem;     /* 96px */
+
+  /* Forma */
+  --radius: 16px;
+  --sombra: 0 12px 32px rgba(46, 42, 43, 0.10);
+}
+
+/* --- Base --- */
+body {
+  background-color: var(--creme);
+  color: var(--carvao);
+  font-family: var(--fonte-corpo);
+  font-weight: 400;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--fonte-display);
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--carvao);
+}
+
+h1 {
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+}
+
+h2 {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+}
+
+h3 {
+  font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+}
