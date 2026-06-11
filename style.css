@@ -348,7 +348,7 @@ h3 {
    ========================================================================== */
 
 .hero {
-  padding: var(--esp-6) 0;
+  padding: var(--esp-5) 0;
   overflow: hidden; /* contém a forma orgânica de fundo */
 }
 
@@ -489,7 +489,7 @@ h3 {
    ========================================================================== */
 
 .encomendas {
-  padding: var(--esp-6) 0;
+  padding: var(--esp-5) 0;
 }
 
 .encomendas__interno {
@@ -581,7 +581,7 @@ h3 {
    ========================================================================== */
 
 .sobre {
-  padding: var(--esp-6) 0;
+  padding: var(--esp-5) 0;
 }
 
 .sobre__interno {
@@ -628,7 +628,7 @@ h3 {
    ========================================================================== */
 
 .localizacao {
-  padding: var(--esp-6) 0;
+  padding: var(--esp-5) 0;
 }
 
 .localizacao__interno {
