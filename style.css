@@ -74,8 +74,8 @@ select {
   --branco: #FFFFFF;
 
   /* Tipografia */
-  --fonte-display: 'Fraunces', serif;
-  --fonte-corpo: 'Inter', sans-serif;
+  --fonte-display: 'Cormorant Garamond', Georgia, serif;
+  --fonte-corpo: 'Jost', system-ui, sans-serif;
 
   /* Espaçamentos (escala) */
   --esp-1: 0.5rem;   /*  8px */
@@ -96,7 +96,7 @@ body {
   color: var(--carvao);
   font-family: var(--fonte-corpo);
   font-weight: 400;
-  line-height: 1.6;
+  line-height: 1.7;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -106,20 +106,31 @@ h2,
 h3 {
   font-family: var(--fonte-display);
   font-weight: 600;
-  line-height: 1.15;
   color: var(--carvao);
 }
 
-h1 {
-  font-size: clamp(2.25rem, 5vw, 3.5rem);
+/* Cormorant é mais fina/alta que a Fraunces: pede mais tamanho e peso */
+h1,
+.hero__titulo {
+  font-family: var(--fonte-display);
+  font-weight: 600;
+  font-size: clamp(2.75rem, 7vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.01em;
 }
 
-h2 {
-  font-size: clamp(1.75rem, 4vw, 2.5rem);
+h2,
+.secao-titulo {
+  font-family: var(--fonte-display);
+  font-weight: 600;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.1;
 }
 
 h3 {
-  font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+  font-family: var(--fonte-display);
+  font-weight: 600;
+  font-size: 1.35rem;
 }
 
 /* ==========================================================================
