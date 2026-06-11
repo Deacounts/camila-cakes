@@ -52,6 +52,15 @@ select {
   color: inherit;
 }
 
+/* Fallback global de foco de teclado: garante indicador visível em
+   qualquer elemento interativo que não tenha regra :focus-visible própria
+   (ex.: links do rodapé sobre fundo escuro). As regras mais específicas
+   por componente continuam prevalecendo. */
+:focus-visible {
+  outline: 2px solid var(--celeste);
+  outline-offset: 2px;
+}
+
 /* --- Design tokens --- */
 :root {
   /* Cores */
