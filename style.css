@@ -463,3 +463,85 @@ h3 {
     transition: none;
   }
 }
+
+/* ==========================================================================
+   Encomendas (#encomendas)
+   ========================================================================== */
+
+.encomendas {
+  padding: var(--esp-6) 0;
+}
+
+.encomendas__interno {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--esp-3);
+}
+
+/* --- Cabeçalho de seção (reutilizável) --- */
+.secao-cabecalho {
+  margin-bottom: var(--esp-5);
+}
+
+.secao-eyebrow {
+  font-family: var(--fonte-corpo);
+  font-weight: 500;
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--celeste);
+  margin-bottom: var(--esp-1);
+}
+
+.secao-titulo {
+  margin-bottom: var(--esp-2);
+}
+
+.secao-apoio {
+  font-size: 1.125rem;
+  color: var(--cinza);
+  max-width: 48ch;
+}
+
+/* --- Carrossel automático de bolos --- */
+.carrossel-viewport {
+  width: 100%;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
+}
+
+.carrossel-track {
+  display: flex;
+  gap: 18px;
+  width: max-content;
+  animation: carrossel-scroll 36s linear infinite;
+}
+
+.carrossel-viewport:hover .carrossel-track {
+  animation-play-state: paused;
+}
+
+.carrossel-track figure {
+  margin: 0;
+  flex: 0 0 260px;
+}
+
+.carrossel-track img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  display: block;
+  border-radius: var(--radius);
+  box-shadow: var(--sombra);
+}
+
+@keyframes carrossel-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(calc(-50% - 9px)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carrossel-track { animation: none; }
+  .carrossel-viewport { overflow-x: auto; }
+}
