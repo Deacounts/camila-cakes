@@ -322,3 +322,144 @@ h3 {
     transition: none;
   }
 }
+
+/* ==========================================================================
+   Hero / Vitrine (#inicio)
+   ========================================================================== */
+
+.hero {
+  padding: var(--esp-6) 0;
+  overflow: hidden; /* contém a forma orgânica de fundo */
+}
+
+.hero__interno {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: var(--esp-6);
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--esp-3);
+}
+
+/* --- Coluna de texto --- */
+.hero__eyebrow {
+  font-family: var(--fonte-corpo);
+  font-weight: 500;
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--celeste);
+  margin-bottom: var(--esp-2);
+}
+
+.hero__titulo {
+  margin-bottom: var(--esp-3);
+  max-width: 14ch;
+}
+
+.hero__apoio {
+  font-size: 1.125rem;
+  color: var(--cinza);
+  max-width: 46ch;
+  margin-bottom: var(--esp-4);
+}
+
+.hero__acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--esp-2);
+}
+
+/* botão secundário (ghost com borda celeste) */
+.cta-secundario {
+  display: inline-block;
+  background-color: transparent;
+  color: var(--celeste);
+  font-family: var(--fonte-corpo);
+  font-weight: 500;
+  padding: var(--esp-1) var(--esp-3);
+  border: 2px solid var(--celeste);
+  border-radius: var(--radius);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.cta-secundario:hover {
+  background-color: var(--celeste);
+  color: var(--branco);
+}
+
+.cta-secundario:focus-visible {
+  outline: 3px solid var(--celeste);
+  outline-offset: 2px;
+}
+
+/* --- Coluna da foto --- */
+.hero__foto {
+  position: relative;
+}
+
+/* detalhe orgânico de marca atrás da foto */
+.hero__foto::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  width: 70%;
+  height: 70%;
+  right: -6%;
+  top: -8%;
+  background-color: var(--celeste-claro);
+  opacity: 0.35;
+  border-radius: 42% 58% 63% 37% / 43% 38% 62% 57%;
+}
+
+.hero__foto img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--sombra);
+}
+
+/* ==========================================================================
+   Hero — responsivo
+   ========================================================================== */
+@media (max-width: 768px) {
+  .hero {
+    padding: var(--esp-5) 0;
+  }
+
+  .hero__interno {
+    grid-template-columns: 1fr;
+    gap: var(--esp-4);
+  }
+
+  /* texto em cima, foto embaixo */
+  .hero__texto {
+    order: 1;
+  }
+  .hero__foto {
+    order: 2;
+  }
+
+  .hero__titulo {
+    max-width: 20ch;
+  }
+}
+
+@media (max-width: 400px) {
+  .hero__acoes .cta-whatsapp,
+  .hero__acoes .cta-secundario {
+    flex: 1 1 100%;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cta-secundario {
+    transition: none;
+  }
+}
