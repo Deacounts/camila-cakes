@@ -2,3 +2,6 @@
 node_modules/
 .vercel
 *.log
+
+# Ferramenta de diagnóstico local (medição de layout) — não faz parte do site
+measure.cjs
