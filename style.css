@@ -555,3 +555,50 @@ h3 {
   .carrossel-track { animation: none; }
   .carrossel-viewport { overflow-x: auto; }
 }
+
+/* ==========================================================================
+   Sobre (#sobre)
+   ========================================================================== */
+
+.sobre {
+  padding: var(--esp-6) 0;
+}
+
+.sobre__interno {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--esp-3);
+}
+
+.sobre-bloco {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--esp-5);
+  align-items: center;
+}
+
+.sobre-foto img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--sombra);
+  display: block;
+}
+
+.sobre-texto p:not(.secao-eyebrow):not(.secao-titulo) {
+  color: var(--cinza);
+  line-height: 1.7;
+  margin-bottom: var(--esp-3);
+}
+
+@media (max-width: 768px) {
+  .sobre-bloco {
+    grid-template-columns: 1fr;
+    gap: var(--esp-4);
+  }
+  .sobre-foto {
+    max-width: 420px;
+    margin: 0 auto;
+  }
+}
