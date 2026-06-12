@@ -364,13 +364,17 @@ h3 {
 
 /* --- Coluna de texto --- */
 .hero__eyebrow {
-  font-family: var(--fonte-corpo);
-  font-weight: 500;
-  font-size: 0.8125rem;
-  text-transform: uppercase;
-  letter-spacing: 0.18em;
-  color: var(--celeste);
+  font-family: 'Caveat', cursive;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--rosa);
+  text-transform: none;
+  letter-spacing: normal;
+  display: inline-block;
+  transform: rotate(-3deg);
+  transform-origin: left center;
   margin-bottom: var(--esp-2);
+  line-height: 1;
 }
 
 .hero__titulo {
@@ -504,13 +508,17 @@ h3 {
 }
 
 .secao-eyebrow {
-  font-family: var(--fonte-corpo);
-  font-weight: 500;
-  font-size: 0.8125rem;
-  text-transform: uppercase;
-  letter-spacing: 0.18em;
-  color: var(--celeste);
+  font-family: 'Caveat', cursive;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--rosa);
+  text-transform: none;       /* remove o uppercase anterior */
+  letter-spacing: normal;     /* remove o espaçamento de versalete */
+  display: inline-block;
+  transform: rotate(-3deg);
+  transform-origin: left center;
   margin-bottom: var(--esp-1);
+  line-height: 1;
 }
 
 .secao-titulo {
