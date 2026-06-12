@@ -60,4 +60,18 @@
   /* --- Ano atual no rodapé (evita envelhecer o copyright) --- */
   const anoEl = document.getElementById('ano-atual');
   if (anoEl) anoEl.textContent = new Date().getFullYear();
+
+  /* --- Título manuscrito: anima ao entrar na viewport (uma vez) --- */
+  const tituloMao = document.querySelector('[data-anima-mao]');
+  if (tituloMao) {
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('escrever');
+          obs.unobserve(entry.target); // anima só uma vez
+        }
+      });
+    }, { threshold: 0.4 });
+    obs.observe(tituloMao);
+  }
 })();

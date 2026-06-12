@@ -71,7 +71,9 @@ select {
   --cinza: #5A5A5A;
   --carvao: #2E2A2B;
   --creme: #FBF7F4;
+  --creme-fatias: #F6EFE6;
   --branco: #FFFFFF;
+  --vinho: #6E2235;
 
   /* Tipografia */
   --fonte-display: 'Cormorant Garamond', Georgia, serif;
@@ -507,6 +509,11 @@ h3 {
   margin-bottom: var(--esp-4);
 }
 
+/* separa o cabeçalho dos docinhos do carrossel de bolos acima */
+.secao-cabecalho--docinhos {
+  margin-top: var(--esp-5);
+}
+
 .secao-eyebrow {
   font-family: 'Caveat', cursive;
   font-size: 1.6rem;
@@ -565,8 +572,8 @@ h3 {
 }
 
 @keyframes carrossel-scroll {
-  from { transform: translateX(0); }
-  to { transform: translateX(calc(-50% - 9px)); }
+  from { transform: translateX(calc(-50% - 9px)); }
+  to { transform: translateX(0); }
 }
 
 /* Docinhos: 3 passadas, desliza 1/3 da pista */
@@ -582,6 +589,85 @@ h3 {
 @media (prefers-reduced-motion: reduce) {
   .carrossel-track { animation: none; }
   .carrossel-viewport { overflow-x: auto; }
+}
+
+/* --- Fatias do dia (faixa full-bleed com textura) --- */
+.fatias {
+  background-color: var(--creme-fatias);
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(110, 34, 53, 0.04) 0,
+    rgba(110, 34, 53, 0.04) 1px,
+    transparent 1px,
+    transparent 12px
+  );
+  padding: var(--esp-5) 0;
+  margin: var(--esp-4) 0;
+}
+
+.fatias__interno {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--esp-3);
+}
+
+/* --- Fatias do dia (lista alternada) --- */
+.fatias-lista {
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-5);
+  margin-top: var(--esp-4);
+}
+
+.fatia-item {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: var(--esp-4);
+  align-items: center;
+}
+
+.fatia-item--invertido .fatia-foto {
+  order: 2;
+}
+
+.fatia-foto {
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--sombra);
+}
+
+.fatia-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .5s ease;
+}
+
+.fatia-item:hover .fatia-foto img {
+  transform: scale(1.04);
+}
+
+.fatia-texto p {
+  color: var(--cinza);
+  line-height: 1.6;
+  margin: var(--esp-1) 0 var(--esp-3);
+}
+
+@media (max-width: 768px) {
+  .fatia-item,
+  .fatia-item--invertido {
+    grid-template-columns: 1fr;
+    gap: var(--esp-2);
+  }
+  .fatia-item--invertido .fatia-foto {
+    order: 0;  /* no mobile, foto sempre em cima */
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fatia-foto img { transition: none; }
 }
 
 /* ==========================================================================
@@ -612,6 +698,49 @@ h3 {
   border-radius: var(--radius);
   box-shadow: var(--sombra);
   display: block;
+}
+
+/* Título manuscrito animado ("escrito à mão") */
+.sobre-titulo-mao {
+  display: inline-block;
+  overflow: hidden;
+  margin-bottom: var(--esp-3);
+  padding-right: 0.3em;   /* respiro pra cauda das letras manuscritas não cortar */
+}
+
+.sobre-titulo-mao__texto {
+  font-family: 'Caveat', cursive;
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 700;
+  color: var(--vinho, #6E2235);
+  white-space: nowrap;
+  display: inline-block;
+  padding-right: 0.15em;  /* folga extra dentro do texto */
+  -webkit-mask-image: linear-gradient(to right, #000 0%, #000 100%);
+  mask-image: linear-gradient(to right, #000 0%, #000 100%);
+  -webkit-mask-size: 0% 100%;
+  mask-size: 0% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+
+.sobre-titulo-mao.escrever .sobre-titulo-mao__texto {
+  animation: escrever-mao 2.2s steps(40) forwards;
+}
+
+@keyframes escrever-mao {
+  to {
+    -webkit-mask-size: 100% 100%;
+    mask-size: 100% 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sobre-titulo-mao__texto {
+    -webkit-mask-size: 100% 100%;
+    mask-size: 100% 100%;
+    animation: none;
+  }
 }
 
 .sobre-texto p:not(.secao-eyebrow):not(.secao-titulo) {

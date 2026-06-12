@@ -27,7 +27,7 @@
   <!-- Google Fonts: Cormorant Garamond (display) + Jost (corpo) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
 </head>
@@ -118,8 +118,10 @@
         </div>
       </div>
 
-      <p class="secao-eyebrow">Docinhos gourmet</p>
-      <h2 class="secao-titulo">Brigadeiros e docinhos</h2>
+      <header class="secao-cabecalho secao-cabecalho--docinhos">
+        <h2 class="secao-titulo">Docinhos</h2>
+        <p class="secao-apoio">Feitos para adoçar, complementar e compartilhar.</p>
+      </header>
 
       <div class="carrossel-viewport">
         <div class="carrossel-track carrossel-track--docinhos">
@@ -143,6 +145,60 @@
     </div>
   </section>
 
+  <!-- FATIAS -->
+  <section class="fatias">
+    <div class="fatias__interno">
+      <p class="secao-eyebrow">Fatias</p>
+      <h2 class="secao-titulo">Nossas Novidades</h2>
+
+      <div class="fatias-lista">
+        <div class="fatia-item">
+          <div class="fatia-foto">
+            <img src="assets/img/fatias/bolo-ferrero.png" alt="Fatia de Bolo Ferrero" loading="lazy">
+          </div>
+          <div class="fatia-texto">
+            <h3>Bolo Ferrero</h3>
+            <p>Massa de chocolate, ganache de chocolate com pedaços de avelãs e mousse de Nutella.</p>
+            <a class="cta-secundario" href="https://wa.me/5519996311217?text=Ol%C3%A1!%20Gostaria%20de%20saber%20se%20a%20fatia%20de%20Bolo%20Ferrero%20est%C3%A1%20dispon%C3%ADvel." target="_blank" rel="noopener">Checar disponibilidade</a>
+          </div>
+        </div>
+
+        <div class="fatia-item fatia-item--invertido">
+          <div class="fatia-foto">
+            <img src="assets/img/fatias/pudim-ninho-morango.png" alt="Fatia de Pudim de Ninho com Morango" loading="lazy">
+          </div>
+          <div class="fatia-texto">
+            <h3>Pudim de Ninho com Morango</h3>
+            <p>Massa branca, pudim de ninho e brigadeiro de ninho com morangos.</p>
+            <a class="cta-secundario" href="https://wa.me/5519996311217?text=Ol%C3%A1!%20Gostaria%20de%20saber%20se%20a%20fatia%20de%20Pudim%20de%20Ninho%20com%20Morango%20est%C3%A1%20dispon%C3%ADvel." target="_blank" rel="noopener">Checar disponibilidade</a>
+          </div>
+        </div>
+
+        <div class="fatia-item">
+          <div class="fatia-foto">
+            <img src="assets/img/fatias/pistache-frutas-vermelhas.png" alt="Fatia de Pistache com Frutas Vermelhas" loading="lazy">
+          </div>
+          <div class="fatia-texto">
+            <h3>Pistache com Frutas Vermelhas</h3>
+            <p>Massa branca, brigadeiro de pistache e mousse de pistache com geleia de frutas vermelhas artesanal.</p>
+            <a class="cta-secundario" href="https://wa.me/5519996311217?text=Ol%C3%A1!%20Gostaria%20de%20saber%20se%20a%20fatia%20de%20Pistache%20com%20Frutas%20Vermelhas%20est%C3%A1%20dispon%C3%ADvel." target="_blank" rel="noopener">Checar disponibilidade</a>
+          </div>
+        </div>
+
+        <div class="fatia-item fatia-item--invertido">
+          <div class="fatia-foto">
+            <img src="assets/img/fatias/bolo-pudim.png" alt="Fatia de Bolo Pudim" loading="lazy">
+          </div>
+          <div class="fatia-texto">
+            <h3>Bolo Pudim</h3>
+            <p>Massa branca, pudim de leite condensado e doce de leite.</p>
+            <a class="cta-secundario" href="https://wa.me/5519996311217?text=Ol%C3%A1!%20Gostaria%20de%20saber%20se%20a%20fatia%20de%20Bolo%20Pudim%20est%C3%A1%20dispon%C3%ADvel." target="_blank" rel="noopener">Checar disponibilidade</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- SOBRE -->
   <section class="sobre" id="sobre">
     <div class="sobre__interno">
@@ -152,13 +208,14 @@
         </div>
         <div class="sobre-texto">
           <div class="sobre-cabecalho">
-            <p class="secao-eyebrow">Sobre</p>
+            <div class="sobre-titulo-mao" data-anima-mao>
+              <span class="sobre-titulo-mao__texto">Um pouco da gente</span>
+            </div>
             <h2 class="secao-titulo">Feito à mão, com amor de família</h2>
           </div>
           <div class="sobre-corpo">
-            <!-- [REVISAR COM A CAMILA] — placeholder, trocar pela história real -->
-            <p>[REVISAR COM A CAMILA: 2 a 3 frases sobre como o ateliê começou, o que a motiva, o toque pessoal. Não inventar datas, números de anos de experiência, nem prêmios.]</p>
-            <p>[REVISAR COM A CAMILA: 1 a 2 frases sobre o cuidado com cada encomenda, ingredientes, ou o que torna os bolos dela especiais.]</p>
+            <p>Tudo começou com cupcakes. Eu fazia de todos os sabores e tamanhos — primeiro como o nome Camila Cupcakes — enquanto trabalhava de carteira assinada. As encomendas foram crescendo, crescendo, até que tomei a decisão: larguei o emprego para me dedicar de corpo e alma à confeitaria.</p>
+            <p>Veio então o curso de aperfeiçoamento, e com ele encomendas enormes de bolos e doces para festas. Aos poucos, fui me apaixonando por tudo que a confeitaria é. Hoje, com mais de 8 anos de experiência, tenho nesse trabalho meu coração por inteiro. Sempre fiz questão de usar os melhores ingredientes, sem abrir mão da qualidade e do sabor — cada receita é feita com amor, carinho e capricho, para que meus doces façam parte de momentos inesquecíveis ao lado dos meus clientes.</p>
           </div>
         </div>
       </div>
