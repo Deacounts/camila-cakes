@@ -625,9 +625,20 @@ h3 {
     grid-template-columns: 1fr;
     gap: var(--esp-4);
   }
+  /* dissolve o wrapper para reordenar cabeçalho/foto/corpo no mobile */
+  .sobre-texto {
+    display: contents;
+  }
+  .sobre-cabecalho {
+    order: 1;
+  }
   .sobre-foto {
+    order: 2;
     max-width: 420px;
     margin: 0 auto;
+  }
+  .sobre-corpo {
+    order: 3;
   }
 }
 
