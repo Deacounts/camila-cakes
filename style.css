@@ -550,7 +550,7 @@ h3 {
   display: flex;
   gap: 18px;
   width: max-content;
-  animation: carrossel-scroll 36s linear infinite;
+  animation: carrossel-scroll 60s linear infinite;
 }
 
 .carrossel-viewport:hover .carrossel-track {
