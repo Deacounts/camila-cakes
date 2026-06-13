@@ -553,10 +553,6 @@ h3 {
   gap: 18px;
   width: max-content;
   animation: carrossel-scroll 60s linear infinite;
-  /* Safari iOS: mantém a pista como camada de GPU estável (evita despejo/branco) */
-  will-change: transform;
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
 }
 
 .carrossel-viewport:hover .carrossel-track {
