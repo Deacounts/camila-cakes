@@ -542,8 +542,10 @@ h3 {
 .carrossel-viewport {
   width: 100%;
   overflow: hidden;
+  /* TESTE SAFARI: máscara comentada temporariamente para isolar a causa do sumiço dos carrosséis no iOS
   -webkit-mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
   mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
+  */
 }
 
 .carrossel-track {
