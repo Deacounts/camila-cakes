@@ -538,59 +538,41 @@ h3 {
   max-width: 48ch;
 }
 
-/* --- Carrossel automático de bolos --- */
+/* --- Galeria de arrastar (bolos e docinhos) --- */
 .carrossel-viewport {
-  width: 100%;
-  overflow: hidden;
-  /* TESTE SAFARI: máscara comentada temporariamente para isolar a causa do sumiço dos carrosséis no iOS
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
-  mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
-  */
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: var(--esp-2);
 }
 
 .carrossel-track {
   display: flex;
   gap: 18px;
   width: max-content;
-  animation: carrossel-scroll 60s linear infinite;
-}
-
-.carrossel-viewport:hover .carrossel-track {
-  animation-play-state: paused;
 }
 
 .carrossel-track figure {
   margin: 0;
   flex: 0 0 260px;
+  scroll-snap-align: start;
 }
 
 .carrossel-track img {
   width: 100%;
   height: 320px;
   object-fit: cover;
-  display: block;
   border-radius: var(--radius);
   box-shadow: var(--sombra);
+  display: block;
 }
 
-@keyframes carrossel-scroll {
-  from { transform: translateX(calc(-50% - 9px)); }
-  to { transform: translateX(0); }
-}
-
-/* Docinhos: 3 passadas, desliza 1/3 da pista */
-.carrossel-track--docinhos {
-  animation-name: carrossel-scroll-docinhos;
-}
-
-@keyframes carrossel-scroll-docinhos {
-  from { transform: translateX(0); }
-  to { transform: translateX(calc(-33.333% - 12px)); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .carrossel-track { animation: none; }
-  .carrossel-viewport { overflow-x: auto; }
+/* dica de arraste abaixo de cada título */
+.arraste-dica {
+  font-size: 0.8rem;
+  color: var(--celeste);
+  margin-bottom: var(--esp-2);
+  font-weight: 500;
 }
 
 /* --- Fatias do dia (faixa full-bleed com textura) --- */
