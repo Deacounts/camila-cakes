@@ -74,4 +74,36 @@
     }, { threshold: 0.4 });
     obs.observe(tituloMao);
   }
+
+  /* --- Carrosséis Swiper: autoplay contínuo em loop, direções opostas --- */
+  if (typeof Swiper !== 'undefined') {
+    // Bolos — desliza para a esquerda
+    new Swiper('.bolos-swiper', {
+      slidesPerView: 'auto',
+      spaceBetween: 18,
+      loop: true,
+      speed: 6000,
+      allowTouchMove: true,
+      autoplay: {
+        delay: 0,
+        disableOnInteraction: false,
+        pauseOnMouseEnter: true,
+      },
+    });
+
+    // Docinhos — desliza para a direita (sentido invertido)
+    new Swiper('.docinhos-swiper', {
+      slidesPerView: 'auto',
+      spaceBetween: 18,
+      loop: true,
+      speed: 6000,
+      allowTouchMove: true,
+      autoplay: {
+        delay: 0,
+        disableOnInteraction: false,
+        pauseOnMouseEnter: true,
+        reverseDirection: true,
+      },
+    });
+  }
 })();

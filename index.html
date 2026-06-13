@@ -29,6 +29,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 
+  <!-- Swiper (carrosséis) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -99,16 +102,21 @@
         <p class="secao-apoio">Cada bolo é feito sob encomenda, no tema da sua festa.</p>
       </header>
 
-      <p class="arraste-dica">← arraste para o lado para ver mais →</p>
-
-      <div class="carrossel-viewport">
-        <div class="carrossel-track">
-          <figure><img src="assets/img/bolos/bolo-borboletas.jpg" alt="Bolo decorado com borboletas e rosas"></figure>
-          <figure><img src="assets/img/bolos/bolo-harry-potter.jpg" alt="Bolo temático Harry Potter"></figure>
-          <figure><img src="assets/img/bolos/bolo-kitkat-morango.jpg" alt="Bolo Kit Kat com morangos"></figure>
-          <figure><img src="assets/img/bolos/bolo-moana.jpg" alt="Bolo temático Moana"></figure>
-          <figure><img src="assets/img/bolos/bolo-toy-story.jpg" alt="Bolo temático Toy Story"></figure>
-          <figure><img src="assets/img/bolos/bolo-corinthians.jpg" alt="Bolo temático Corinthians"></figure>
+      <div class="swiper bolos-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide"><img src="assets/img/bolos/bolo-borboletas.jpg" alt="Bolo decorado com borboletas e rosas"></div>
+          <div class="swiper-slide"><img src="assets/img/bolos/bolo-harry-potter.jpg" alt="Bolo temático Harry Potter"></div>
+          <div class="swiper-slide"><img src="assets/img/bolos/bolo-kitkat-morango.jpg" alt="Bolo Kit Kat com morangos"></div>
+          <div class="swiper-slide"><img src="assets/img/bolos/bolo-moana.jpg" alt="Bolo temático Moana"></div>
+          <div class="swiper-slide"><img src="assets/img/bolos/bolo-toy-story.jpg" alt="Bolo temático Toy Story"></div>
+          <div class="swiper-slide"><img src="assets/img/bolos/bolo-corinthians.jpg" alt="Bolo temático Corinthians"></div>
+          <!-- cópias para o loop do Swiper (ocultas para leitores de tela) -->
+          <div class="swiper-slide" aria-hidden="true"><img src="assets/img/bolos/bolo-borboletas.jpg" alt=""></div>
+          <div class="swiper-slide" aria-hidden="true"><img src="assets/img/bolos/bolo-harry-potter.jpg" alt=""></div>
+          <div class="swiper-slide" aria-hidden="true"><img src="assets/img/bolos/bolo-kitkat-morango.jpg" alt=""></div>
+          <div class="swiper-slide" aria-hidden="true"><img src="assets/img/bolos/bolo-moana.jpg" alt=""></div>
+          <div class="swiper-slide" aria-hidden="true"><img src="assets/img/bolos/bolo-toy-story.jpg" alt=""></div>
+          <div class="swiper-slide" aria-hidden="true"><img src="assets/img/bolos/bolo-corinthians.jpg" alt=""></div>
         </div>
       </div>
 
@@ -117,14 +125,21 @@
         <p class="secao-apoio">Feitos para adoçar, complementar e compartilhar.</p>
       </header>
 
-      <p class="arraste-dica">← arraste para o lado para ver mais →</p>
-
-      <div class="carrossel-viewport">
-        <div class="carrossel-track">
-          <figure><img src="assets/img/docinhos/brigadeiros-tradicionais.jpg" alt="Brigadeiros tradicionais"></figure>
-          <figure><img src="assets/img/docinhos/brigadeiros-sortidos.jpg" alt="Brigadeiros sortidos"></figure>
-          <figure><img src="assets/img/docinhos/brigadeiros-amendoim.jpg" alt="Brigadeiros de amendoim"></figure>
-          <figure><img src="assets/img/docinhos/brigadeiros-dourados.jpg" alt="Brigadeiros dourados"></figure>
+      <div class="swiper docinhos-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide"><img src="assets/img/docinhos/brigadeiros-tradicionais.jpg" alt="Brigadeiros tradicionais"></div>
+          <div class="swiper-slide"><img src="assets/img/docinhos/brigadeiros-sortidos.jpg" alt="Brigadeiros sortidos"></div>
+          <div class="swiper-slide"><img src="assets/img/docinhos/brigadeiros-amendoim.jpg" alt="Brigadeiros de amendoim"></div>
+          <div class="swiper-slide"><img src="assets/img/docinhos/brigadeiros-dourados.jpg" alt="Brigadeiros dourados"></div>
+          <!-- cópias para o loop do Swiper (ocultas para leitores de tela) -->
+          <div class="swiper-slide" aria-hidden="true"><img src="assets/img/docinhos/brigadeiros-tradicionais.jpg" alt=""></div>
+          <div class="swiper-slide" aria-hidden="true"><img src="assets/img/docinhos/brigadeiros-sortidos.jpg" alt=""></div>
+          <div class="swiper-slide" aria-hidden="true"><img src="assets/img/docinhos/brigadeiros-amendoim.jpg" alt=""></div>
+          <div class="swiper-slide" aria-hidden="true"><img src="assets/img/docinhos/brigadeiros-dourados.jpg" alt=""></div>
+          <div class="swiper-slide" aria-hidden="true"><img src="assets/img/docinhos/brigadeiros-tradicionais.jpg" alt=""></div>
+          <div class="swiper-slide" aria-hidden="true"><img src="assets/img/docinhos/brigadeiros-sortidos.jpg" alt=""></div>
+          <div class="swiper-slide" aria-hidden="true"><img src="assets/img/docinhos/brigadeiros-amendoim.jpg" alt=""></div>
+          <div class="swiper-slide" aria-hidden="true"><img src="assets/img/docinhos/brigadeiros-dourados.jpg" alt=""></div>
         </div>
       </div>
     </div>
@@ -255,6 +270,7 @@
     </div>
   </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

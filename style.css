@@ -538,27 +538,19 @@ h3 {
   max-width: 48ch;
 }
 
-/* --- Galeria de arrastar (bolos e docinhos) --- */
-.carrossel-viewport {
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  -webkit-overflow-scrolling: touch;
-  padding-bottom: var(--esp-2);
+/* --- Carrosséis Swiper (bolos e docinhos) --- */
+.bolos-swiper,
+.docinhos-swiper {
+  margin-top: var(--esp-4);
 }
 
-.carrossel-track {
-  display: flex;
-  gap: 18px;
-  width: max-content;
+.bolos-swiper .swiper-slide,
+.docinhos-swiper .swiper-slide {
+  width: 260px;
 }
 
-.carrossel-track figure {
-  margin: 0;
-  flex: 0 0 260px;
-  scroll-snap-align: start;
-}
-
-.carrossel-track img {
+.bolos-swiper img,
+.docinhos-swiper img {
   width: 100%;
   height: 320px;
   object-fit: cover;
@@ -567,12 +559,10 @@ h3 {
   display: block;
 }
 
-/* dica de arraste abaixo de cada título */
-.arraste-dica {
-  font-size: 0.8rem;
-  color: var(--celeste);
-  margin-bottom: var(--esp-2);
-  font-weight: 500;
+/* movimento contínuo de "esteira" (linear) em vez de slide-pausa-slide */
+.bolos-swiper .swiper-wrapper,
+.docinhos-swiper .swiper-wrapper {
+  transition-timing-function: linear !important;
 }
 
 /* --- Fatias do dia (faixa full-bleed com textura) --- */
